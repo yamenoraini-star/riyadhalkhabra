@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محافظة رياض الخبراء</title>
+  <meta name="description" content="موقع تعريفي بمحافظة رياض الخبراء في منطقة القصيم: معالمها وتاريخها ومخطط زيارتها.">
+  <!-- Arabic fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">رياض الخبراء</a>
+      <nav>
+        <a href="#about">عن المحافظة</a>
+        <a href="#landmarks">المعالم</a>
+        <a href="#timeline">التاريخ</a>
+        <a href="#planner">خطّط زيارتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== Hero ========== -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p class="badge">منطقة القصيم · المملكة العربية السعودية</p>
+        <h1>رياض الخبراء</h1>
+        <p class="hero-text">روضات على ضفة وادي الرمة، فيها بيوت الطين وسنابل القمح وكرم أهل نجد.</p>
+        <div class="hero-buttons">
+          <a href="#planner" class="btn btn-primary">خطّط زيارتك</a>
+          <a href="#landmarks" class="btn btn-light">اكتشف المعالم</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><strong>31,203</strong><span>نسمة في تعداد 2022</span></div>
+          <div class="stat"><strong>9</strong><span>مراكز إدارية</span></div>
+          <div class="stat"><strong>654 م</strong><span>فوق سطح البحر</span></div>
+          <div class="stat"><strong>1140هـ</strong><span>عمارة الخبراء</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== About ========== -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">عن المحافظة</p>
+          <h2>محافظة وُلدت من مزرعة</h2>
+          <p class="lead">
+            رياض الخبراء إحدى محافظات منطقة القصيم، نشأت امتداداً لبلدتها الأم «الخبراء» على الضفة الشمالية
+            لوادي الرمة. يتبعها تسعة مراكز، وعُرف أهلها بالزراعة والتجارة ورحلات العقيلات إلى العراق والشام ومصر.
+          </p>
+        </div>
+        <ul class="points">
+          <li>
+            <span class="number">1</span>
+            <div>
+              <h3>لماذا «رياض»؟</h3>
+              <p>كانت المزرعة قديماً تُسمّى روضة. حين امتد مزارعو الخبراء غرباً إلى أراضٍ خصبة عذبة الماء، حفروا آبارهم فيها وسمّوها رياض الخبراء.</p>
+            </div>
+          </li>
+          <li>
+            <span class="number">2</span>
+            <div>
+              <h3>أرض القمح والتمر</h3>
+              <p>اشتهرت بقمح طيّب عُرف بـ«عيش الخبراء»، وما زالت من المحافظات الزراعية في القصيم ويُقام فيها مهرجان للتمور.</p>
+            </div>
+          </li>
+          <li>
+            <span class="number">3</span>
+            <div>
+              <h3>موقع على الطريق</h3>
+              <p>تقع غرب القصيم، يمر بوسطها طريق القصيم – المدينة القديم، وتحدّها البكيرية شمالاً والرس جنوباً.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== Landmarks ========== -->
+    <section id="landmarks" class="section section-sand">
+      <div class="container">
+        <p class="eyebrow">أبرز المعالم</p>
+        <h2>خمس محطات تستحق الوقوف</h2>
+        <p class="muted">اختر معلماً لتتعرّف عليه.</p>
+
+        <div class="landmarks-grid">
+          <!-- The buttons are created by script.js -->
+          <div id="landmark-buttons" class="landmark-buttons"></div>
+
+          <article class="landmark-card">
+            <img id="landmark-image" src="images/place-heritage-town.jpg" alt="">
+            <div class="landmark-body">
+              <h3 id="landmark-name"></h3>
+              <p id="landmark-summary" class="muted"></p>
+              <div id="landmark-facts" class="facts"></div>
+            </div>
+          </article>
+        </div>
+        <p class="note">الصور رسوم توضيحية وليست صوراً فوتوغرافية للمواقع.</p>
+      </div>
+    </section>
+
+    <!-- ========== Timeline ========== -->
+    <section id="timeline" class="section section-dark">
+      <div class="container narrow">
+        <p class="eyebrow">الخط الزمني</p>
+        <h2>ثلاثة قرون من الطين إلى المدينة الصحية</h2>
+
+        <ol class="timeline">
+          <li><span class="year">1140هـ</span><h3>عمارة الخبراء</h3><p>عمر آل عفالق بلدة الخبراء على ضفة وادي الرمة بعد انتقالهم من عنيزة، كما ذكر المؤرخ إبراهيم بن عيسى.</p></li>
+          <li><span class="year">بعد ذلك</span><h3>نشأة الرياض</h3><p>امتدت المزارع غرباً حتى بلغت روضات خصبة عذبة الماء، فحُفرت فيها الآبار وسُمّيت «رياض الخبراء»، أي مزارع الخبراء.</p></li>
+          <li><span class="year">نحو 1275هـ</span><h3>انتقال الإمارة</h3><p>انتقلت الإمارة من الخبراء إلى رياض الخبراء بعد أن كثر سكانها وانتعشت فيها الزراعة والتجارة.</p></li>
+          <li><span class="year">1333هـ</span><h3>بناء السور</h3><p>بُني للبلدة سور «العقدة» بارتفاع نحو سبعة أمتار لحمايتها.</p></li>
+          <li><span class="year">1380هـ</span><h3>زيارة الملك سعود</h3><p>زار الملك سعود رياض الخبراء وصلّى في مسجد المطوعية بالديرة القديمة.</p></li>
+          <li><span class="year">1395هـ</span><h3>تأسيس البلدية</h3><p>تأسست بلدية رياض الخبراء لتبدأ مرحلة التنظيم العمراني والخدمات الحديثة.</p></li>
+          <li><span class="year">1402هـ</span><h3>سيل البلدة القديمة</h3><p>أغرق السيل بلدة الخبراء القديمة فانتقل آخر سكانها إلى مخطط جديد، ثم رُمّمت لاحقاً لتصبح بلدة تراثية.</p></li>
+          <li><span class="year">1440هـ / 2019م</span><h3>مدينة صحية</h3><p>اعتمدت منظمة الصحة العالمية رياض الخبراء مدينة صحية، ضمن أوائل المدن السعودية.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== Visit planner ========== -->
+    <section id="planner" class="section">
+      <div class="container">
+        <p class="eyebrow">مخطط الزيارة</p>
+        <h2>رتّب يومك في رياض الخبراء</h2>
+        <p class="muted">اختر مدينة الانطلاق والمعالم التي تودّ زيارتها، وسنقترح لك جدولاً بالمسافة والتوقيت.</p>
+
+        <div class="planner-grid">
+          <form class="planner-form" id="planner-form">
+            <fieldset>
+              <legend>1. من أين تنطلق؟</legend>
+              <div class="origins">
+                <label><input type="radio" name="origin" value="buraydah" checked><span>بريدة<small>74 كم</small></span></label>
+                <label><input type="radio" name="origin" value="unaizah"><span>عنيزة<small>46 كم</small></span></label>
+                <label><input type="radio" name="origin" value="rass"><span>الرس<small>15 كم</small></span></label>
+              </div>
+            </fieldset>
+
+            <label class="field-label" for="depart">2. وقت الانطلاق</label>
+            <select id="depart">
+              <option value="420">7:00 ص</option>
+              <option value="480" selected>8:00 ص</option>
+              <option value="540">9:00 ص</option>
+              <option value="600">10:00 ص</option>
+              <option value="780">1:00 م</option>
+              <option value="900">3:00 م</option>
+              <option value="960">4:00 م</option>
+            </select>
+
+            <fieldset>
+              <legend>3. ماذا تودّ أن تزور؟</legend>
+              <!-- The checkboxes are created by script.js -->
+              <div id="stops" class="stops"></div>
+            </fieldset>
+          </form>
+
+          <div class="planner-result">
+            <h3 id="result-title"></h3>
+            <div class="result-stats">
+              <div><span>المسافة ذهاباً</span><strong id="one-way"></strong></div>
+              <div><span>ذهاباً وعودة</span><strong id="round-trip"></strong></div>
+              <div><span>القيادة لكل اتجاه</span><strong id="drive-time"></strong></div>
+              <div><span>مدة الرحلة كاملة</span><strong id="total-time"></strong></div>
+            </div>
+            <ol id="schedule" class="schedule"></ol>
+            <p class="note">أوقات القيادة تقديرية بمتوسط سرعة 80 كم/س، ومدد الزيارة مقترحة. تأكّد من مواعيد العمل قبل زيارتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="logo">رياض الخبراء</p>
+      <p>موقع تعريفي بمحافظة رياض الخبراء في منطقة القصيم. المعلومات من مصادر منشورة مثل سعوديبيديا وإمارة منطقة القصيم وصحيفة الجزيرة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
